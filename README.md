@@ -11,7 +11,7 @@
 
 I'm in 11th grade at the **Professional High School of Computer Programming and Innovation** in Burgas, Bulgaria. I build full-stack apps in **Python** and like projects that have to work for real: on a real map, for a real competition or for a real user.
 
-- 🚦 Building **MOVA**, a traffic simulator for real streets, for the John Atanasov IT tournament (Dec 2026)
+- 🚦 Built **MOVA**, an open-source traffic simulator for real streets, and competed with it at the John Atanasov IT tournament (Dec 2026)
 - 🤖 Robotics club, team **Maze Runners**: 🥇 1st in 3D Labyrinth and 🥉 3rd in Mini Sumo at Robo Liga 2026–27
 - 🧠 AI club member, now working on a self-driving car for **IRO Vienna**
 - 💼 Open to **junior / intern developer roles**: part-time during school, full-time in summer
@@ -44,7 +44,7 @@ What happens to traffic when you close a street? MOVA answers that on the **real
 
 **My part:** the simulation side — the SUMO pipeline, the metrics, the variant search and the worker. Iveta built the UI and API.
 
-🔒 Code goes public after the tournament (4–6 Dec 2026).
+**[→ code](https://github.com/VATenev23/MOVA)** · [try a mini version in the browser](https://valeri-tenev.vercel.app/#demo)
 </details>
 
 ### 🚒 Fire & Rescue Command System
@@ -52,7 +52,7 @@ What happens to traffic when you close a street? MOVA answers that on the **real
 
 A real-time dispatch platform for the Burgas fire service: report an incident on the map, dispatch the nearest unit and watch it drive there **along real roads**.
 
-`Python` `Flask` `SQLAlchemy` `Leaflet` `OSRM` `Chart.js` · solo · Feb–Jun 2026 · [**→ code**](https://github.com/codingburgas/iara-gdbpzn-VATenev23)
+`Python` `Flask` `SQLAlchemy` `Leaflet` `OSRM` `Chart.js` · solo · Feb–Jun 2026 · [**→ code**](https://github.com/VATenev23/fire-rescue-command)
 
 <details>
 <summary><b>▶ Features</b></summary>
@@ -124,7 +124,7 @@ An installable water-tracker app with an **AI chat** that knows how much you've 
 | 🥇 | **Robo Liga 2026–27, round 1** · 3D Labyrinth · TU Varna | **1st place** |
 | 🥉 | **Robo Liga 2026–27, round 1** · Mini Sumo · TU Varna | **3rd place** |
 | 🚗 | **IRO Vienna** · autonomous driving | building it now |
-| 🏁 | **John Atanasov IT tournament** · MOVA | 4–6 Dec 2026 |
+| 🏁 | **John Atanasov IT tournament** · MOVA · Distributed Applications | competed, Dec 2026 |
 
 <details>
 <summary><b>▶ The robots</b></summary>
@@ -144,6 +144,7 @@ An installable water-tracker app with an **AI chat** that knows how much you've 
 | IT Specialist — HTML and CSS | 771 / 1000 | 2024 |
 | Microsoft Office Specialist — Word Associate | 884 / 1000 | 2024 |
 | Goethe-Zertifikat A1 | 51 / 60 · sehr gut | 2026 |
+| Deutschcamp, Fürstenfeld (Austria) — German course | 25 hours | 2026 |
 
 ---
 
