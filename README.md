@@ -139,6 +139,8 @@ An installable water-tracker app with an **AI chat** that knows how much you've 
 
 | Certification | Score | Year |
 |---|---|---|
+| **IT Specialist — Data Analytics** | **1000 / 1000** | 2026 |
+| **IT Specialist — Python** | **960 / 1000** | 2026 |
 | IT Specialist — JavaScript | 880 / 1000 | 2025 |
 | Microsoft Office Specialist — Excel Associate | 775 / 1000 | 2025 |
 | IT Specialist — HTML and CSS | 771 / 1000 | 2024 |
